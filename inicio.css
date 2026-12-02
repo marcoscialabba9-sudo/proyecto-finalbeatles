@@ -179,6 +179,8 @@ font-size: 50px;
 /*Albums*/
 .añ{
     color: #222;
+    padding: 20px;
+    text-align: center;
 }
 .albums{
     display: flex;
@@ -195,7 +197,9 @@ font-size: 50px;
 
 /*Videos*/
 .aqw{
-    color: #222;
+    color: aliceblue;
+    text-align: center;
+    background-color: #222;
 }
 .vid{
  display: flex;
@@ -228,32 +232,70 @@ gap: 10px;
 }
 
 /*Contacto*/
-.Contacto{
+.form-1{
+  background-color: #222;
+    border:2px solid aliceblue;
+    border-radius: 2px;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    background-color: #222;
+    margin: 25px;
+    padding: 10px;
 }
+.form-2{
+    background-color: #222;
+    border:2px solid aliceblue;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222;
+    margin: 25px;
+}
+.body-form{
+    background-color: #222;
+}
+.comentarios{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 4px;
+    margin: 4px;
+}
+.lab{
+    margin: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.im{
+border: 3px solid aliceblue;
+border-radius: 3px;
+}
+
+.envi{
+    background-color: #222;
+    color: aliceblue;
+    border: 2px solid aliceblue;
+    border-radius: 4px;
+    padding: 2px;
+    font-size: larger;
+    margin: 5px;
+    width: 150px;
+}
+.botones{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .t{
+    background-color: #222;
     display: flex;
     justify-content: center;
     align-items: center;
     /*en este span centre el h2*/
 }
-.form{
-    background-color:#222;
-    padding: 50px;
-    width: 200em;
-    /*aca al formulario le puse un ancho que ocupe toda la pantalla y un padding asi no quedaba pegado  alas paredes
-    y un color de fondo*/
- }
-.sele{
-    padding: 10px;
-    border: 2px solid aliceblue;
-    border-radius: 10px;
-/*aca a la eleccion de localidad le puse bordes redondeados, y otro padding
-lo mismo que la clase em que es el correo*/
-}
+
 .em{
+    background-color: #222;
     padding: 10px;
     border: 2px solid aliceblue;
     border-radius: 10px;

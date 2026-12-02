@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Global Beatles Day</title>
     <link rel="stylesheet" href="inicio.css">
 </head>
 
-<body>
+<body class="body-form">
     <header class="head">
         <h1>GLOBAL BEATLES DAY</h1>
         <p>Celebrando el legado de The Beatles cada 25 de junio.</p>
@@ -24,42 +24,36 @@
         </ul>
     </nav>
     <div class="logoo">
-<img src="./assets/The-Beatles-emblema.jpg" alt="" width="400" height="200">
+        <img src="./assets/The-Beatles-emblema.jpg" alt="" width="400" height="200">
     </div>
-<div class="ulti">
-    <h1><strong>Newsletter</strong></h1>
-    <h2 class="Contacto"><span class="t">ÚNETE A LA LISTA DE CORREO</span></h2>
-    <h3><strong> Regístrate para recibir noticias, ofertas y otras comunicaciones de marketing sobre The Beatles de
-            Apple Corps y Universal Music Group. Puede darse de baja en cualquier momento</strong></h3>
-</div>
-    <div class="form">
-        <form action="" method="post">
-            <div class="em">
-                <label for="email"><strong>Correo Electronico</strong></label>
-                <input type="email" name="email" id="email" class="form-entrada"> <br>
-            </div>
-
-            <div class="sele">
-                <p><strong>Localidad</strong></p>
-                <select name="localidad" id="localidad" class="form-select" required>
-                    <option value="">seleccionar una opcion</option>
-                    <option value="EE.UU">EE.UU</option>
-                    <option value="Inglaterra">Inglaterra</option>
-                    <option value="Argentina" selected>Argentina</option>
-                    <option value="Colombia" selected>Colombia</option>
-                    <option value="Ecuador" selected>Ecuador</option>
-                    <option value="Canada" selected>Canada</option>
-                    <option value="Mexico" selected>Mexico</option>
-                    <option value="Brasil" selected>Brasil</option>
-                    <option value="Chile" selected>Chile</option>
-                    <option value="Uruguay" selected>Uruguay</option>
-                </select>
-            </div>
-
-            <input type="submit" value="enviar" class="form-btn">  
-        </form>
+    <div class="ulti">
+        <h1><strong>Newsletter</strong></h1>
+        <h2 class="Contacto"><span class="t">ÚNETE A LA LISTA DE CORREO</span></h2>
+        <h3><strong> Regístrate para recibir noticias, ofertas y otras comunicaciones de marketing sobre The Beatles de
+                Apple Corps y Universal Music Group. Puede darse de baja en cualquier momento</strong></h3>
     </div>
-    <p class="ulti"><strong>Suscripción al boletín: Al enviar su dirección de correo electrónico y hacer clic en "regístrate", dará
+
+    <form action="" method="post">
+        <fieldset class="form-1">
+            <label for="Nombre" class="lab">Nombre</label>
+            <input type="text" name="Nombre" id="Nombre" class="im">
+            <label for="apellido" class="lab">Apellido</label>
+            <input type="text" name="Apellido" id="Apellido" class="im">
+            <label for="email" class="lab">Email</label>
+            <input type="email" name="email" id="email" class="im">
+        </fieldset>
+        <fieldset class="form-2">
+            <legend class="comentarios">COMENTARIOS</legend>
+            <textarea name="comentarios" id="comentarios" rows="10" cols="100"></textarea>
+        </fieldset>
+        <div class="botones">
+            <input type="submit" value="Enviar" class="envi">
+            <input type="reset" value="Limpiar" class="envi">
+        </div>
+    </form>
+
+    <p class="ulti"><strong>Suscripción al boletín: Al enviar su dirección de correo electrónico y hacer clic en
+            "regístrate", dará
             su
             consentimiento para que Apple Corps y Universal Music Group utilicen su dirección de correo electrónico
             (incluido su nombre) para enviarle su boletín de The Beatles y otro marketing directo por correo
@@ -75,7 +69,8 @@
             relación
             con la forma en que utilizamos su información personal para este propósito. Para obtener más detalles sobre
             todo
-            esto, consulte nuestro aviso de privacidad <a href="https://www.thebeatles.com/privacy-policy" class="aqui">[aquí]</a></strong></p>
+            esto, consulte nuestro aviso de privacidad <a href="https://www.thebeatles.com/privacy-policy"
+                class="aqui">[aquí]</a></strong></p>
     <footer>
         <section>
             <p>Hecho Por Marco Scialabba</p>
